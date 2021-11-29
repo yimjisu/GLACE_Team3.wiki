@@ -64,3 +64,8 @@ Response format : JSON
 ## POST seatUnclicked
 * 특정 좌석 선택을 해제했을 때
 # 3. 예약 정보
+## POST 
+공연 정보, 사용자 개인정보 (전화번호, 비밀번호), 선택한 좌석
+-> 공연의 좌석 정보 수정 & 예약 정보 추가
+
+## GET 
