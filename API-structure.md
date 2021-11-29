@@ -3,10 +3,12 @@ API 구조
 ## GET requestShowInfo
 * return : 모든 공연 정보
 ### Example Response
-{ title: "공연이름", place : "장소", period, 
+[ { name: "A", place: "교분", startperiod: "2021.12.01", endperiod: "2021.12.31", time: "100분", img: poster }, { name:"B" ... } ] 
 
 ## GET showSelected
+* return : 선택한 공연의 공연 날짜와 시간 및 좌석
 ### Example Response
+{ "12-01-2021": [{startTime: "10:00", endTime: "12:00", reservedSeat: 100, allSeat: 600} , {} ... ], "12-02-2021":[ ... ] }
 
 ## POST show
 
