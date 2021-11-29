@@ -13,8 +13,6 @@ Response format : JSON
 |show_id|necessary|The id of show for which to return results|12345|
 |date_id|necessary|The date info of show for which to return results|12-11-10:00|
 
-#### Example Request
-
 #### Example Response
 `{
 "map" : {
@@ -41,7 +39,6 @@ Response format : JSON
 }`
 
 ## GET shows/reservation
-## GET shows/seat
 * 특정 공연 좌석 배치도의 예약 상태를 return
 #### Resource Information
 Response format : JSON
@@ -51,8 +48,6 @@ Response format : JSON
 |------|---|---|---|
 |show_id|necessary|The id of show for which to return results|12345|
 |date_id|necessary|The date info of show for which to return results|12-11-10:00|
-
-#### Example Request
 
 #### Example Response
 `{ 'done' : ['A1', 'A2', 'B2', 'B3'],
