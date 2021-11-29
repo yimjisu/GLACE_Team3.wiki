@@ -20,7 +20,7 @@ Response format : JSON
  "width" : 982,
  "height" : 610
 },
-"backgroun" : "#f0f0f0"
+"background" : "#f0f0f0"
 },
 "seats" : [
  {
