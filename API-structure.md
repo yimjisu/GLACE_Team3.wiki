@@ -1,8 +1,14 @@
 API 구조
 # 1. 공연 정보
+## GET requestShowInfo
+
+### Example Response
+
+## GET showSelected
+### Example Response
 
 # 2. 좌석 정보
-## GET shows/seat
+## GET seatInfo
 * 특정 공연의 좌석 배치도를 return
 #### Resource Information
 Response format : JSON
@@ -38,7 +44,7 @@ Response format : JSON
 } , ..., ]
 }`
 
-## GET shows/reservation
+## GET checkSeatReservation
 * 특정 공연 좌석 배치도에서 선점된 좌석을 list로 return
 #### Resource Information
 Response format : JSON
