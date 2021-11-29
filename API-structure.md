@@ -1,11 +1,14 @@
 API 구조
 # 1. 공연 정보
 ## GET requestShowInfo
-
+* return : 모든 공연 정보
 ### Example Response
+{ title: "공연이름", place : "장소", period, 
 
 ## GET showSelected
 ### Example Response
+
+## POST show
 
 # 2. 좌석 정보
 ## GET seatInfo
