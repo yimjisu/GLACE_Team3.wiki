@@ -39,7 +39,7 @@ Response format : JSON
 }`
 
 ## GET shows/reservation
-* 특정 공연 좌석 배치도의 예약 상태를 return
+* 특정 공연 좌석 배치도에서 선점된 좌석을 list로 return
 #### Resource Information
 Response format : JSON
 
@@ -50,8 +50,5 @@ Response format : JSON
 |date_id|necessary|The date info of show for which to return results|12-11-10:00|
 
 #### Example Response
-`{ 'done' : ['A1', 'A2', 'B2', 'B3'],
-  'doing' : ['A3', 'A4'],
-}`
-예약이 완료된 좌석과 선점만 하고 아직 예약까지는 안된 좌석 분리
+`['A1', 'A2', 'B2', 'B3']`
 # 3. 예약 정보
