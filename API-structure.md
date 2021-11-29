@@ -57,4 +57,10 @@ Response format : JSON
 
 #### Example Response
 `['A1', 'A2', 'B2', 'B3']`
+
+## POST seatClicked
+* 특정 좌석을 선택했을 때
+
+## POST seatUnclicked
+* 특정 좌석 선택을 해제했을 때
 # 3. 예약 정보
