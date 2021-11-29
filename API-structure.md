@@ -5,12 +5,16 @@ API 구조
 ### Example Response
 [ { name: "A", place: "교분", startperiod: "2021.12.01", endperiod: "2021.12.31", time: "100분", img: poster }, { name:"B" ... } ] 
 
+## POST showname
+* 선택한 공연 이름
+
 ## GET showSelected
 * return : 선택한 공연의 공연 날짜와 시간 및 좌석
 ### Example Response
 { "12-01-2021": [{startTime: "10:00", endTime: "12:00", reservedSeat: 100, allSeat: 600} , {} ... ], "12-02-2021":[ ... ] }
 
 ## POST show
+* 선택한 공연 날짜/시간
 
 # 2. 좌석 정보
 ## GET seatInfo
