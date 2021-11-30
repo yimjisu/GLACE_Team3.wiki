@@ -2,9 +2,9 @@ API 구조
 # 1. 공연 정보
 ## GET requestShowInfo
 * return : 모든 공연 정보
-* Input Data Example
-<br/>No input data requires
-* Output Data Example
+* Input Data Format Example<br/>
+No input data requires
+* Output Data Format Example<br/>
 `[{
 title : "공연 제목", place : "장소", startDate : "21.11.11", endDate : "21.11.21", runTime: "120", poster : "img url"
 }, ...]`
@@ -14,77 +14,74 @@ title : "공연 제목", place : "장소", startDate : "21.11.11", endDate : "21
 
 ## GET showSelected
 * return : 선택한 공연의 공연 날짜와 시간 및 좌석
-* Input Data Example
-<br/>No input data requires
-* Output Data Example
-`{
-<br/>        // 공연 날짜 시간: 예약 완료 좌석 (예약 완료, 예약중 두 상태 모두)
-<br/>        "21.11.24 16:00": 6,
-<br/>        "21.11.24 18:00": 0,
-<br/>        "21.11.24 20:00": 0 
-<br/>    }`
-
+* Input Data Format Example<br/>
+No input data requires
+* Output Data Format Example<br/>
+> {
+><br/>         // 공연 날짜 시간: 예약 완료 좌석 (예약 완료, 예약중 두 상태 모두)
+> <br/>        "21.11.24 16:00": 6,
+><br/>         "21.11.24 18:00": 0,
+><br/>         "21.11.24 20:00": 0 
+><br/> }
 ## POST show
 * 선택한 공연 날짜/시간
 
 # 2. 좌석 정보
 ## GET seatInfo
 * 특정 공연의 좌석 배치도 및 예약한 좌석 정보를 return
-#### Resource Information
-Response format : JSON
+* Input Data Format Example<br/>
+> {<br/>
+>         title: "겨울이야기",<br/>
+>         date: "21.11.24",<br/>
+>         time: "16:00"<br/>
+>         seat: "A8"<br/>
+>     }
 
-* Input Data Example
-`{<br/>
-        title: "겨울이야기",<br/>
-        date: "21.11.24",<br/>
-        time: "16:00"<br/>
-        seat: "A8"<br/>
-    }`
+* Output Data Format Example
+>{ <br/>
+>        jsonFilePath: "data base url",<br/>
+>        reserved: ['A10', 'B16', 'C2', 'D5'],<br/>
+>        progress: ['A8', 'C25']<br/>
+> }
 
-* Output Data Example
-`{<br/>
-       jsonFilePath: "data base url",<br/>
-       reserved: ['A10', 'B16', 'C2', 'D5'],<br/>
-       progress: ['A8', 'C25']<br/>
-}`
 * Format of json file
-`{
-"map" : {
- "size" : {
- "width" : 982,
- "height" : 610
-},
-"background" : "#f0f0f0"
-},
-"seats" : [
- {
- "color":"#36c",
- "rectangles" : [
- "lefttop" : {
- "x" : 17,
- "y" : 251
- },
- "size" : {
- "width" : 20,
- "height" : 20
- }, ...,
- ]
-} , ..., ]
-}`
+> {
+> "map" : {
+>  "size" : {
+>  "width" : 982,
+>  "height" : 610
+> },
+> "background" : "#f0f0f0"
+> },
+> "seats" : [
+>  {
+>  "color":"#36c",
+>  "rectangles" : [
+>  "lefttop" : {
+>  "x" : 17,
+>  "y" : 251
+>  },
+>  "size" : {
+>  "width" : 20,
+>  "height" : 20
+>  }, ...,
+>  ]
+> } , ..., ]
+> }
 
 ## GET checkSeatReservation
 * 특정 공연 좌석 배치도에서 선점된 좌석을 list로 return
-* Input Data Example
-`{<br/>
-        title: "겨울이야기",<br/>
-        date: "21.11.24",<br/>
-        time: "16:00"<br/>
-        seat: "A8"<br/>
-}`
+* Input Data Format Example
+> {<br/>
+>         title: "겨울이야기",<br/>
+>         date: "21.11.24",<br/>
+>         time: "16:00"<br/>
+>         seat: "A8"<br/>
+> }
 
-* Output Data Example
-0: 좌석 선점 중, 좌석 선택 불가능<br/>
-1: 좌석 선택 가능
+* Output Data Format Example
+> 0: 좌석 선점 중, 좌석 선택 불가능<br/>
+> 1: 좌석 선택 가능
 ## POST seatClicked
 * 특정 좌석을 선택했을 때
 
@@ -94,16 +91,15 @@ Response format : JSON
 ## POST addReservationInfo
 공연 정보, 사용자 개인정보 (전화번호, 비밀번호), 선택한 좌석
 -> 공연의 좌석 정보 수정 & 예약 정보 추가
-- input data format example
-
-    {
-        title: "겨울이야기",
-        date: "21.11.24",
-        time: "16:00",
-        place: "인사동",
-        phone:"01012345678",
-        password:"abcdef1!",
-        seat:["A1","A2"]
-        
-    }
+* Input Data Format Example
+>     {
+>         title: "겨울이야기",
+>         date: "21.11.24",
+>         time: "16:00",
+>         place: "인사동",
+>         phone:"01012345678",
+>         password:"abcdef1!",
+>         seat:["A1","A2"]
+>         
+>     }
 ## GET 
