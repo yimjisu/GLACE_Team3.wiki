@@ -2,16 +2,27 @@ API 구조
 # 1. 공연 정보
 ## GET requestShowInfo
 * return : 모든 공연 정보
-### Example Response
-[ { name: "A", place: "교분", startperiod: "2021.12.01", endperiod: "2021.12.31", time: "100분", img: poster }, { name:"B" ... } ] 
+* Input Data Example
+<br/>No input data requires
+* Output Data Example
+`[{
+title : "공연 제목", place : "장소", startDate : "21.11.11", endDate : "21.11.21", runTime: "120", poster : "img url"
+}, ...]`
 
 ## POST showname
 * 선택한 공연 이름
 
 ## GET showSelected
 * return : 선택한 공연의 공연 날짜와 시간 및 좌석
-### Example Response
-{ "12-01-2021": [{startTime: "10:00", endTime: "12:00", reservedSeat: 100, allSeat: 600} , {} ... ], "12-02-2021":[ ... ] }
+* Input Data Example
+<br/>No input data requires
+* Output Data Example
+`{
+<br/>        // 공연 날짜 시간: 예약 완료 좌석 (예약 완료, 예약중 두 상태 모두)
+<br/>        "21.11.24 16:00": 6,
+<br/>        "21.11.24 18:00": 0,
+<br/>        "21.11.24 20:00": 0 
+<br/>    }`
 
 ## POST show
 * 선택한 공연 날짜/시간
@@ -22,19 +33,20 @@ API 구조
 #### Resource Information
 Response format : JSON
 
-#### Input Data Example
-|Name|Required|Description|Example|
-|------|---|---|---|
-|show_name|necessary|The name of show for which to return results|겨울 이야기|
-|date|necessary|The date info of show for which to return results|21.11.24|
-|time|necessary|The time info of show for which to return results|16:00|
+* Input Data Example
+`{<br/>
+        title: "겨울이야기",<br/>
+        date: "21.11.24",<br/>
+        time: "16:00"<br/>
+        seat: "A8"<br/>
+    }`
 
-#### Output Data Example
-{<br/>
-            jsonFilePath: "data base url",<br/>
-            reserved: ['A10', 'B16', 'C2', 'D5'],<br/>
-            progress: ['A8', 'C25']<br/>
-}
+* Output Data Example
+`{<br/>
+       jsonFilePath: "data base url",<br/>
+       reserved: ['A10', 'B16', 'C2', 'D5'],<br/>
+       progress: ['A8', 'C25']<br/>
+}`
 * Format of json file
 `{
 "map" : {
@@ -62,18 +74,17 @@ Response format : JSON
 
 ## GET checkSeatReservation
 * 특정 공연 좌석 배치도에서 선점된 좌석을 list로 return
-#### Resource Information
-Response format : JSON
+* Input Data Example
+`{<br/>
+        title: "겨울이야기",<br/>
+        date: "21.11.24",<br/>
+        time: "16:00"<br/>
+        seat: "A8"<br/>
+}`
 
-#### Parameters
-|Name|Required|Description|Example|
-|------|---|---|---|
-|show_id|necessary|The id of show for which to return results|12345|
-|date_id|necessary|The date info of show for which to return results|12-11-10:00|
-
-#### Example Response
-`['A1', 'A2', 'B2', 'B3']`
-
+* Output Data Example
+0: 좌석 선점 중, 좌석 선택 불가능<br/>
+1: 좌석 선택 가능
 ## POST seatClicked
 * 특정 좌석을 선택했을 때
 
