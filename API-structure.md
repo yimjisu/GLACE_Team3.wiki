@@ -18,17 +18,24 @@ API 구조
 
 # 2. 좌석 정보
 ## GET seatInfo
-* 특정 공연의 좌석 배치도를 return
+* 특정 공연의 좌석 배치도 및 예약한 좌석 정보를 return
 #### Resource Information
 Response format : JSON
 
-#### Parameters
+#### Input Data Example
 |Name|Required|Description|Example|
 |------|---|---|---|
-|show_id|necessary|The id of show for which to return results|12345|
-|date_id|necessary|The date info of show for which to return results|12-11-10:00|
+|show_name|necessary|The name of show for which to return results|겨울 이야기|
+|date|necessary|The date info of show for which to return results|21.11.24|
+|time|necessary|The time info of show for which to return results|16:00|
 
-#### Example Response
+#### Output Data Example
+{<br/>
+            jsonFilePath: "data base url",<br/>
+            reserved: ['A10', 'B16', 'C2', 'D5'],<br/>
+            progress: ['A8', 'C25']<br/>
+}
+* Format of json file
 `{
 "map" : {
  "size" : {
