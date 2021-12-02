@@ -102,4 +102,33 @@ No input data requires
 >         seat:["A1","A2"]
 >         
 >     }
-## GET 
+## POST checkReservationInfo
+핸드폰 번호, 비밀번호
+->예약한 공연 정보
+* Input Data Format Example
+
+    {
+        
+        phone:"01012345678",
+        password:"abcdef1!",
+        
+    }
+
+* Output Data Format Example
+    [
+        {
+            password: 'qwertyui',
+            seat: [ 'A115' ],
+            date: '11-28-2021',
+            place: 'C',
+            time: {
+            endTime: '14:00',
+            allSeat: 400,
+            startTime: '12:00',
+            reservedSeat: 200
+            },
+            title: '방방콘',
+            phone: '01023433333'
+        },
+        ...
+    ]
