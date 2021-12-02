@@ -112,7 +112,7 @@ No input data requires
 > }
 
 * Output Data Format Example
-> `[<br/>
+> [<br/>
 >         {<br/>
 >             <t/>password: 'qwertyui',<br/>
 >             seat: [ 'A115' ],<br/>
@@ -128,4 +128,4 @@ No input data requires
 >             phone: '01023433333'<br/>
 >         },<br/>
 >         ...<br/>
-> ]`
+> ]
