@@ -107,10 +107,8 @@ No input data requires
 ->예약한 공연 정보
 * Input Data Format Example
 >    {
->        
 >        phone:"01012345678",
->        password:"abcdef1!",
->        
+>        password:"abcdef1!",   
 >    }
 
 * Output Data Format Example
