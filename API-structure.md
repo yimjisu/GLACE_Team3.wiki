@@ -113,7 +113,7 @@ No input data requires
 
 * Output Data Format Example
 > [<br/>
->         {<br/>
+>         {  
 >             <t/>password: 'qwertyui',<br/>
 >             seat: [ 'A115' ],<br/>
 >             date: '11-28-2021',<br/>
