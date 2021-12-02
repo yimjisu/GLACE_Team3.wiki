@@ -110,7 +110,10 @@ No input data requires
 >         phone:"01012345678",
 >         password:"abcdef1!"
 > }
-
+`{
+        phone:"01012345678",
+        password:"abcdef1!"
+    }`
 * Output Data Format Example
 > [
 >         {
