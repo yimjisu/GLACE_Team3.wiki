@@ -106,7 +106,6 @@ No input data requires
 핸드폰 번호, 비밀번호
 ->예약한 공연 정보
 * Input Data Format Example
-
 >    {
 >        
 >        phone:"01012345678",
