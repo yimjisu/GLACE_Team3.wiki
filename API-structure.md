@@ -45,13 +45,15 @@ No input data requires
 
 * Format of data of jsonFile(path)
 > {<br/>
-> "map" : {<br/>
->  "size" : {<br/>
->  "width" : 982,<br/>
->  "height" : 610<br/>
-> },<br/>
-> "background" : "#f0f0f0"<br/>
-> },<br/>
+> "map" : 
+>    {<br/>
+>        "size" : 
+>        {<br/>
+>           "width" : 982,<br/>
+>           "height" : 610<br/>
+>        },<br/>
+>        "background" : "#f0f0f0"<br/>
+>    },<br/>
 > "seats" : [<br/>
 >  {<br/>
 >  "color":"#36c",<br/>
