@@ -44,7 +44,7 @@ No input data requires
 > }
 
 * Format of data of jsonFile(path)
-> {<br/>
+> {
 > "map" : 
 >>    {
 >>>        "size" : 
