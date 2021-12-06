@@ -110,7 +110,7 @@ No input data requires
 * Output Data Format Example
 > [<br/>
 >         {  
->             password: 'qwertyui',<br/>
+>             password: 'qwerty1!',<br/>
 >             seat: [ 'A115' ],<br/>
 >             date: '11-28-2021',<br/>
 >             place: 'C',<br/>
