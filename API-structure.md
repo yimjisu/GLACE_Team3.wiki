@@ -56,7 +56,7 @@ No input data requires
 >    },<br/>
 > "seats" : [<br/>
 >  {<br/>
->  "color":"#36c",<br/>   
+>  "color":"#36c",<br/>
 >  "rectangles" : [<br/>
 >  "lefttop" : {<br/>
 >  "x" : 17,<br/>
