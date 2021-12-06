@@ -16,15 +16,14 @@ title : "공연 제목", place : "장소", startDate : "21.11.11", endDate : "21
 * Input Data Format Example<br/>
 No input data requires
 * Output Data Format Example<br/>
-> {
+> {  
 >         '11-24-2021': [
 >             { time: '10:00', reservaedSeat: 3 },
 >             { time: '14:00', reservaedSeat: 2 }
 >         ],
 >         '11-26-2021': [ { time: '10:00', reservaedSeat: 2 } ]
-> }
-## POST show
-* 선택한 공연 날짜/시간
+>   }
+
 
 # 2. 좌석 정보
 ## GET seatInfo
