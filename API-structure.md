@@ -42,10 +42,10 @@ No input data requires
 >        reserved: ['A10', 'B16', 'C2', 'D5'],<br/>
 >        progress: ['A8', 'C25']<br/>
 > }
-`{ <br/>
-        jsonFile: "data base url",<br/>
-        reserved: ['A10', 'B16', 'C2', 'D5'],<br/>
-        progress: ['A8', 'C25']<br/>
+`{   
+        jsonFile: "data base url",  
+        reserved: ['A10', 'B16', 'C2', 'D5'],  
+        progress: ['A8', 'C25']  
  }`
 * Format of data of jsonFile(path)
 > {
