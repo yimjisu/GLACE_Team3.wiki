@@ -70,28 +70,25 @@ No input data requires
 > } , ..., ]<br/>
 > }<br/>
 
-## GET checkSeatReservation
+## POST seat/:seatID
 * 특정 공연 좌석 배치도에서 선점된 좌석을 list로 return
 * Input Data Format Example
 > {<br/>
 >         title: "겨울이야기",<br/>
 >         date: "21.11.24",<br/>
 >         time: "16:00"<br/>
->         seat: "A8"<br/>
+>         seat: "A8"<br/>,
+>         type: "Progress" or "Cancel" or "Reserved"
 > }
 
 * Output Data Format Example
 > 0: 좌석 선점 중, 좌석 선택 불가능<br/>
 > 1: 좌석 선택 가능
-## POST seatClicked
-* 특정 좌석을 선택했을 때
 
-## POST seatUnclicked
-* 특정 좌석 선택을 해제했을 때
 # 3. 예약 정보
-## POST addReservationInfo
+## POST reservation
 공연 정보, 사용자 개인정보 (전화번호, 비밀번호), 선택한 좌석
--> 공연의 좌석 정보 수정 & 예약 정보 추가
+-> 예약 정보 db에 추가
 * Input Data Format Example
 >     {
 >         title: "겨울이야기",
@@ -103,7 +100,7 @@ No input data requires
 >         seat:["A1","A2"]
 >         
 >     }
-## POST checkReservationInfo
+## POST /user/reservation
 핸드폰 번호, 비밀번호
 ->예약한 공연 정보
 * Input Data Format Example
