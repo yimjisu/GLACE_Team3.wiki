@@ -46,7 +46,7 @@ No input data requires
 * Format of data of jsonFile(path)
 > {  
 > "map" :   
-   > {
+> {
 >    "size" : 
 >        {
 >           "width" : 982,
@@ -56,7 +56,7 @@ No input data requires
 >    },<br/>
 > "seats" : [<br/>
 >  {<br/>
->  "color":"#36c",<br/>
+>  "color":"#36c",<br/>   
 >  "rectangles" : [<br/>
 >  "lefttop" : {<br/>
 >  "x" : 17,<br/>
