@@ -38,35 +38,35 @@ No input data requires
 
 * Output Data Format Example
 >{ <br/>
->        jsonFilePath: "data base url",<br/>
+>        jsonFile: "data base url",<br/>
 >        reserved: ['A10', 'B16', 'C2', 'D5'],<br/>
 >        progress: ['A8', 'C25']<br/>
 > }
 
-* Format of json file
-> {
-> "map" : {
->  "size" : {
->  "width" : 982,
->  "height" : 610
-> },
-> "background" : "#f0f0f0"
-> },
-> "seats" : [
->  {
->  "color":"#36c",
->  "rectangles" : [
->  "lefttop" : {
->  "x" : 17,
->  "y" : 251
->  },
->  "size" : {
->  "width" : 20,
->  "height" : 20
->  }, ...,
->  ]
-> } , ..., ]
-> }
+* Format of data of jsonFile(path)
+> {<br/>
+> "map" : {<br/>
+>  "size" : {<br/>
+>  "width" : 982,<br/>
+>  "height" : 610<br/>
+> },<br/>
+> "background" : "#f0f0f0"<br/>
+> },<br/>
+> "seats" : [<br/>
+>  {<br/>
+>  "color":"#36c",<br/>
+>  "rectangles" : [<br/>
+>  "lefttop" : {<br/>
+>  "x" : 17,<br/>
+>  "y" : 251<br/>
+>  },<br/>
+>  "size" : {<br/>
+>  "width" : 20,<br/>
+>  "height" : 20<br/>
+>  }, ...,<br/>
+>  ]<br/>
+> } , ..., ]<br/>
+> }<br/>
 
 ## GET checkSeatReservation
 * 특정 공연 좌석 배치도에서 선점된 좌석을 list로 return
