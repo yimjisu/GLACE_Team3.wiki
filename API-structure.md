@@ -48,16 +48,16 @@ No input data requires
         progress: ['A8', 'C25']  
  }`
 * Format of data of jsonFile(path)
-> {
-> "map" : 
->>    {
->>    "size" : 
->>>        {
->>>           "width" : 982,
->>>           "height" : 610
->>>        },
->>        "background" : "#f0f0f0"
->>    },<br/>
+> {  
+> "map" :   
+>    {
+>    "size" : 
+>        {
+>           "width" : 982,
+>           "height" : 610
+>        },
+>         "background" : "#f0f0f0"
+>    },<br/>
 > "seats" : [<br/>
 >  {<br/>
 >  "color":"#36c",<br/>
