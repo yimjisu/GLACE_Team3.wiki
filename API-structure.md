@@ -47,7 +47,7 @@ No input data requires
 > {  
 > "map" :   
 > {
->    "size" : 
+>    "size"
 >        {
 >           "width" : 982,
 >           "height" : 610
