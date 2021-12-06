@@ -1,6 +1,6 @@
 API 구조
 # 1. 공연 정보
-## GET requestShowInfo
+## GET shows
 * return : 모든 공연 정보
 * Input Data Format Example<br/>
 No input data requires
@@ -9,7 +9,7 @@ No input data requires
 title : "공연 제목", place : "장소", startDate : "21.11.11", endDate : "21.11.21", runTime: "120", poster : "img url"
 }, ...]`
 
-## POST showname
+## POST show/:name
 * 선택한 공연 이름
 
 ## GET showSelected
@@ -34,7 +34,6 @@ No input data requires
 >         title: "겨울이야기",<br/>
 >         date: "21.11.24",<br/>
 >         time: "16:00"<br/>
->         seat: "A8"<br/>
 >     }
 
 * Output Data Format Example
