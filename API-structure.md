@@ -9,20 +9,20 @@ No input data requires
 title : "공연 제목", place : "장소", startDate : "21.11.11", endDate : "21.11.21", runTime: "120", poster : "img url"
 }, ...]`
 
-## POST show/:name
-* 선택한 공연 이름
 
-## GET showSelected
-* return : 선택한 공연의 공연 날짜와 시간 및 좌석
+
+## GET show/:name
+* return : 선택한 공연의 공연 날짜와 시간 및 예약된 좌석 개수
 * Input Data Format Example<br/>
 No input data requires
 * Output Data Format Example<br/>
 > {
-><br/>         // 공연 날짜 시간: 예약 완료 좌석 (예약 완료, 예약중 두 상태 모두)
-> <br/>        "21.11.24 16:00": 6,
-><br/>         "21.11.24 18:00": 0,
-><br/>         "21.11.24 20:00": 0 
-><br/> }
+>         '11-24-2021': [
+>             { time: '10:00', reservaedSeat: 3 },
+>             { time: '14:00', reservaedSeat: 2 }
+>         ],
+>         '11-26-2021': [ { time: '10:00', reservaedSeat: 2 } ]
+> }
 ## POST show
 * 선택한 공연 날짜/시간
 
@@ -97,8 +97,7 @@ No input data requires
 >         place: "인사동",
 >         phone:"01012345678",
 >         password:"abcdef1!",
->         seat:["A1","A2"]
->         
+>         seat:["A1","A2"]  
 >     }
 ## POST /user/reservation
 핸드폰 번호, 비밀번호
