@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/70205721/145035505-8a0d850a-fc49-4568-9e6f-6fafe40aa28b.png)
 # 사용자 인터페이스
-## 인터페이스 오버뷰
+## 페이지별 사용자 인터페이스
 ### 공연 선택 화면
 ![image](https://user-images.githubusercontent.com/70205721/145031256-2f62d214-6686-49d6-9242-a849ba055aad.png)
 
