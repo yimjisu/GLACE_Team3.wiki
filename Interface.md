@@ -1,20 +1,21 @@
 ![image](https://user-images.githubusercontent.com/70205721/145035505-8a0d850a-fc49-4568-9e6f-6fafe40aa28b.png)
 # 사용자 인터페이스
-## 공연 선택 화면
+## 인터페이스 오버뷰
+### 공연 선택 화면
 ![image](https://user-images.githubusercontent.com/70205721/145031256-2f62d214-6686-49d6-9242-a849ba055aad.png)
 
-## 공연 시간 선택 화면
+### 공연 시간 선택 화면
 ![image](https://user-images.githubusercontent.com/70205721/145031319-e58293f9-5ed8-4f61-80c9-c9331c4fdb96.png)
 
-## 좌석 선택 화면
+### 좌석 선택 화면
 ![image](https://user-images.githubusercontent.com/70205721/145031468-66cee843-b1f4-4891-8f28-9ebe59e30a12.png)
 
-## 개인정보 입력 화면
+### 개인정보 입력 화면
 ![image](https://user-images.githubusercontent.com/70205721/145031644-84b5e373-7888-488e-8e51-14b0bf44a426.png)
 
-## 예약 완료 화면
+### 예약 완료 화면
 ![image](https://user-images.githubusercontent.com/70205721/145031778-7ad221e0-4c9e-4754-95af-1680c3ea41df.png)
 
-## 예약 확인 화면
+### 예약 확인 화면
 ![image](https://user-images.githubusercontent.com/70205721/145031850-db882d07-8136-4e18-b169-16d5f27ec724.png)
 ![image](https://user-images.githubusercontent.com/70205721/145031898-8c752306-52e3-4c8d-9115-6243c34b3258.png)
