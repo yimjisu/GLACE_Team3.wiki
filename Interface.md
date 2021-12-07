@@ -1,32 +1,35 @@
 ![image](https://user-images.githubusercontent.com/70205721/145036027-74484d6c-f731-4243-8c28-d5c4c2fe65b1.png)
-사용자가 브라우저를 통해 사용자 인터페이스를 접하고 상호작용을 진행한다. 사용자가 특정한 입력을 하면, HTTP Request를 이용하여 서버에 데이터를 요청하고 서버는 해당 Request를 확인하여 데이터 베이스에서 필요한 데이터를 가져온 뒤, 정해진 Format에 맞추어 Client로 Response를 전달한다. 전송된 데이터는 클라이언트에서 적절한 가공 뒤 화면에 출력된다.
-# 사용자 인터페이스
-사용자가 직접적으로 상호 작용하는 인터페이스
-## 페이지별 사용자 인터페이스
-### 1. 공연 선택 화면
-![image](https://user-images.githubusercontent.com/70205721/145031256-2f62d214-6686-49d6-9242-a849ba055aad.png)
+사용자가 브라우저를 통해 사용자 인터페이스를 접하고 상호작용을 진행한다. 사용자가 특정한 입력을 하면, HTTP Request를 이용하여 서버에 데이터를 요청하고 서버는 해당 Request를 확인하여 데이터 베이스에서 필요한 데이터를 가져온 뒤, 정해진 Format에 맞추어 Client로 Response를 전달한다. 전송된 데이터는 클라이언트에서 적절한 가공 뒤 화면에 출력된다.           
+# 사용자 인터페이스          
+사용자가 직접적으로 상호 작용하는 인터페이스              
+## 페이지별 사용자 인터페이스           
+### 1. 공연 선택 화면                
+![image](https://user-images.githubusercontent.com/70205721/145031256-2f62d214-6686-49d6-9242-a849ba055aad.png)                 
 
-### 2. 공연 시간 선택 화면
-![image](https://user-images.githubusercontent.com/70205721/145031319-e58293f9-5ed8-4f61-80c9-c9331c4fdb96.png)
+### 2. 공연 시간 선택 화면           
+![image](https://user-images.githubusercontent.com/70205721/145031319-e58293f9-5ed8-4f61-80c9-c9331c4fdb96.png)           
 
-### 3. 좌석 선택 화면
-![image](https://user-images.githubusercontent.com/70205721/145031468-66cee843-b1f4-4891-8f28-9ebe59e30a12.png)
+### 3. 좌석 선택 화면           
+![image](https://user-images.githubusercontent.com/70205721/145031468-66cee843-b1f4-4891-8f28-9ebe59e30a12.png)          
 
-### 4. 개인정보 입력 화면
-![image](https://user-images.githubusercontent.com/70205721/145031644-84b5e373-7888-488e-8e51-14b0bf44a426.png)
+### 4. 개인정보 입력 화면            
+![image](https://user-images.githubusercontent.com/70205721/145031644-84b5e373-7888-488e-8e51-14b0bf44a426.png)             
 
-### 5. 예약 완료 화면
-![image](https://user-images.githubusercontent.com/70205721/145031778-7ad221e0-4c9e-4754-95af-1680c3ea41df.png)
+### 5. 예약 완료 화면           
+![image](https://user-images.githubusercontent.com/70205721/145031778-7ad221e0-4c9e-4754-95af-1680c3ea41df.png)           
 
-### 6. 예약 확인 화면
-![image](https://user-images.githubusercontent.com/70205721/145031850-db882d07-8136-4e18-b169-16d5f27ec724.png)
-![image](https://user-images.githubusercontent.com/70205721/145031898-8c752306-52e3-4c8d-9115-6243c34b3258.png)
+### 6. 예약 확인 화면              
+![image](https://user-images.githubusercontent.com/70205721/145031850-db882d07-8136-4e18-b169-16d5f27ec724.png)            
+![image](https://user-images.githubusercontent.com/70205721/145031898-8c752306-52e3-4c8d-9115-6243c34b3258.png)           
 
-## 사용자 인터페이스 세부 컴포넌트
-### 모든 페이지
+## 사용자 인터페이스 세부 컴포넌트          
+### 모든 페이지         
 - 상단 바
-![image](https://user-images.githubusercontent.com/70205721/145038619-3a22a947-bc21-4cfa-9dd0-d132afcc403f.png)
-현재 진행 중인 단계를 표시해준다. 아직 진행하지 않은 단계는 검은색, 현재 진행중인 단계는 하늘색, 완료된 단계는 파랑색으로 표시된다.
-- 예약 확인 페이지      
+![image](https://user-images.githubusercontent.com/70205721/145038619-3a22a947-bc21-4cfa-9dd0-d132afcc403f.png)          
+현재 진행 중인 단계를 표시해준다. 아직 진행하지 않은 단계는 검은색, 현재 진행중인 단계는 하늘색, 완료된 단계는 파랑색으로 표시된다.         
+- 예약 확인 페이지               
 ![image](https://user-images.githubusercontent.com/70205721/145038660-b6143a54-193f-4d6c-8183-aca20c20c977.png)       
-예약 확인 페이지로 이동한다.
+예약 확인 페이지로 이동한다.         
+### 공연 선택 페이지              
+![image](https://user-images.githubusercontent.com/70205721/145039126-4525d5c1-001d-42de-b2ce-b0e788055326.png)             
+예약 가능한 공연 정보를 표시한다.                 
