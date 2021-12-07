@@ -54,8 +54,8 @@
 좌석 정보를 보여준다. 선택 가능한 좌석은 연한색으로 표시되며, 선택한 좌석은 진한색, 선택 불가능한 좌석은 X 표시가 되어 있다. 사용자가 마우스 휠을 이용하여 좌석도의 크기를 줄이거나 늘일 수 있으며 드래그를 통해 좌석도를 움직일 수 있다.     
 ### 개인정보 입력 페이지
 - 예약 정보 확인      
-![image](https://user-images.githubusercontent.com/70205721/145041080-fd6fe2fa-3544-4c1d-af4d-7de2cc4cef32.png)
-현재 예약을 진행하는 공연에 대한 정보를 표시한다. 사용자가 선택한 공연의 포스터, 장소, 날짜, 시간 및 좌석이 표시된다.
+![image](https://user-images.githubusercontent.com/70205721/145041080-fd6fe2fa-3544-4c1d-af4d-7de2cc4cef32.png)      
+현재 예약을 진행하는 공연에 대한 정보를 표시한다. 사용자가 선택한 공연의 포스터, 장소, 날짜, 시간 및 좌석이 표시된다.      
 - 개인정보 입력     
-![image](https://user-images.githubusercontent.com/70205721/145041236-82dcfbb2-26a9-43b4-b384-ab867ecb44c9.png)
-예약을 구분할 수 있는 개인정보를 입력하는 부분이다.
+![image](https://user-images.githubusercontent.com/70205721/145041236-82dcfbb2-26a9-43b4-b384-ab867ecb44c9.png)      
+예약을 구분할 수 있는 개인정보를 입력하는 부분이다.     
