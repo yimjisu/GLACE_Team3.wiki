@@ -27,6 +27,6 @@
 - 상단 바
 ![image](https://user-images.githubusercontent.com/70205721/145038619-3a22a947-bc21-4cfa-9dd0-d132afcc403f.png)
 현재 진행 중인 단계를 표시해준다. 아직 진행하지 않은 단계는 검은색, 현재 진행중인 단계는 하늘색, 완료된 단계는 파랑색으로 표시된다.
-- 예약 확인 페이지\n
-![image](https://user-images.githubusercontent.com/70205721/145038660-b6143a54-193f-4d6c-8183-aca20c20c977.png)\n
+- 예약 확인 페이지      
+![image](https://user-images.githubusercontent.com/70205721/145038660-b6143a54-193f-4d6c-8183-aca20c20c977.png)       
 예약 확인 페이지로 이동한다.
