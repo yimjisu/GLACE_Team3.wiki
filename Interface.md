@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/70205721/145035505-8a0d850a-fc49-4568-9e6f-6fafe40aa28b.png)
+![image](https://user-images.githubusercontent.com/70205721/145036027-74484d6c-f731-4243-8c28-d5c4c2fe65b1.png)
 # 사용자 인터페이스
 ## 페이지별 사용자 인터페이스
 ### 공연 선택 화면
