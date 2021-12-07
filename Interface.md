@@ -35,6 +35,27 @@
 ![image](https://user-images.githubusercontent.com/70205721/145039589-ad93831f-d719-4764-b6ff-a60a9df29006.png)       
 이전 페이지, 다음 페이지로 이동한다.
 ### 공연 선택 페이지              
+- 공연 리스트     
 ![image](https://user-images.githubusercontent.com/70205721/145039126-4525d5c1-001d-42de-b2ce-b0e788055326.png)             
 예약 가능한 공연 정보를 표시한다. 사용자가 특정 공연을 클릭할 경우 해당 공연의 시간 선택 페이지로 이동한다.
-### 공연 시간 선택 페이지                 
+### 공연 시간 선택 페이지            
+- 공연 날짜      
+![image](https://user-images.githubusercontent.com/70205721/145039767-2970cc54-2b13-4f87-993e-8cef3c7d8fa6.png)    
+공연을 예매할 수 있는 날짜를 보여준다. 사용자가 공연을 보고자 하는 날짜를 클릭하여 선택할 수 있다.      
+- 공연 시간      
+![image](https://user-images.githubusercontent.com/70205721/145040123-cfe21681-c6b6-4cd1-9a63-661f62d99261.png)
+선택한 날짜의 공연 시간 및 좌석 정보를 보여준다. 사용자가 원하는 시간을 선택할 수 있다.      
+### 좌석 선택 페이지
+- 인원수 선택    
+![image](https://user-images.githubusercontent.com/70205721/145040421-3821f655-1192-4bed-965f-e4883a9da7ba.png)    
+공연 예매를 진행할 인원수를 선택할 수 있다. + 버튼을 누를 경우 인원수가 1늘어나며 - 버튼을 누를 경우 인원수가 1 줄어든다.
+- 좌석 정보     
+![image](https://user-images.githubusercontent.com/70205721/145040606-94c4dcaa-23f2-4fe7-91b2-582c19f52181.png)    
+좌석 정보를 보여준다. 선택 가능한 좌석은 연한색으로 표시되며, 선택한 좌석은 진한색, 선택 불가능한 좌석은 X 표시가 되어 있다. 사용자가 마우스 휠을 이용하여 좌석도의 크기를 줄이거나 늘일 수 있으며 드래그를 통해 좌석도를 움직일 수 있다.     
+### 개인정보 입력 페이지
+- 예약 정보 확인      
+![image](https://user-images.githubusercontent.com/70205721/145041080-fd6fe2fa-3544-4c1d-af4d-7de2cc4cef32.png)
+현재 예약을 진행하는 공연에 대한 정보를 표시한다. 사용자가 선택한 공연의 포스터, 장소, 날짜, 시간 및 좌석이 표시된다.
+- 개인정보 입력     
+![image](https://user-images.githubusercontent.com/70205721/145041236-82dcfbb2-26a9-43b4-b384-ab867ecb44c9.png)
+예약을 구분할 수 있는 개인정보를 입력하는 부분이다.
