@@ -1,22 +1,23 @@
 ![image](https://user-images.githubusercontent.com/70205721/145036027-74484d6c-f731-4243-8c28-d5c4c2fe65b1.png)
 사용자가 브라우저를 통해 사용자 인터페이스를 접하고 상호작용을 진행한다. 사용자가 특정한 입력을 하면, HTTP Request를 이용하여 서버에 데이터를 요청하고 서버는 해당 Request를 확인하여 데이터 베이스에서 필요한 데이터를 가져온 뒤, 정해진 Format에 맞추어 Client로 Response를 전달한다. 전송된 데이터는 클라이언트에서 적절한 가공 뒤 화면에 출력된다.
 # 사용자 인터페이스
+사용자가 직접적으로 상호 작용하는 인터페이스
 ## 페이지별 사용자 인터페이스
-### 공연 선택 화면
+### 1. 공연 선택 화면
 ![image](https://user-images.githubusercontent.com/70205721/145031256-2f62d214-6686-49d6-9242-a849ba055aad.png)
 
-### 공연 시간 선택 화면
+### 2. 공연 시간 선택 화면
 ![image](https://user-images.githubusercontent.com/70205721/145031319-e58293f9-5ed8-4f61-80c9-c9331c4fdb96.png)
 
-### 좌석 선택 화면
+### 3. 좌석 선택 화면
 ![image](https://user-images.githubusercontent.com/70205721/145031468-66cee843-b1f4-4891-8f28-9ebe59e30a12.png)
 
-### 개인정보 입력 화면
+### 4. 개인정보 입력 화면
 ![image](https://user-images.githubusercontent.com/70205721/145031644-84b5e373-7888-488e-8e51-14b0bf44a426.png)
 
-### 예약 완료 화면
+### 5. 예약 완료 화면
 ![image](https://user-images.githubusercontent.com/70205721/145031778-7ad221e0-4c9e-4754-95af-1680c3ea41df.png)
 
-### 예약 확인 화면
+### 6. 예약 확인 화면
 ![image](https://user-images.githubusercontent.com/70205721/145031850-db882d07-8136-4e18-b169-16d5f27ec724.png)
 ![image](https://user-images.githubusercontent.com/70205721/145031898-8c752306-52e3-4c8d-9115-6243c34b3258.png)
