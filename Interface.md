@@ -30,6 +30,11 @@
 - 예약 확인 페이지               
 ![image](https://user-images.githubusercontent.com/70205721/145038660-b6143a54-193f-4d6c-8183-aca20c20c977.png)       
 예약 확인 페이지로 이동한다.         
+- 이전, 다음 버튼        
+![image](https://user-images.githubusercontent.com/70205721/145039557-e0342d43-efbc-42a0-b5e3-d329d8d056b6.png)
+![image](https://user-images.githubusercontent.com/70205721/145039589-ad93831f-d719-4764-b6ff-a60a9df29006.png)       
+이전 페이지, 다음 페이지로 이동한다.
 ### 공연 선택 페이지              
 ![image](https://user-images.githubusercontent.com/70205721/145039126-4525d5c1-001d-42de-b2ce-b0e788055326.png)             
-예약 가능한 공연 정보를 표시한다.                 
+예약 가능한 공연 정보를 표시한다. 사용자가 특정 공연을 클릭할 경우 해당 공연의 시간 선택 페이지로 이동한다.
+### 공연 시간 선택 페이지                 
