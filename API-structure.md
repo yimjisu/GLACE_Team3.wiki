@@ -73,9 +73,9 @@
 * Input : 선택한 공연 정보, 좌석 및 해당 좌석을 선점 / 취소 / 예약하고자 하는지
 * Output : 해당 좌석이 선점되었는지 아닌지
 * Result
-** Progress : 선점이 안된 경우 Firestore에서 해당 좌석이 Progress로 저장됨
-** Cancel : Firestore에서 해당 좌석이 delete됨
-** Reserved : Firestore에서 해당 좌석이 Reserved로 저장됨 
+1. Progress : 선점이 안된 경우 Firestore에서 해당 좌석이 Progress로 저장됨
+2. Cancel : Firestore에서 해당 좌석이 delete됨
+3. Reserved : Firestore에서 해당 좌석이 Reserved로 저장됨 
 * Input Data Format Example
 >         {
 >                  title: "겨울이야기",
