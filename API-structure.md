@@ -114,7 +114,8 @@
 
 * Output Data Format Example
 >         [{  
->             password: 'qwerty1!',
+>             phone:"01012345678",
+>             password: 'abcdef1!',
 >             seat: [ 'A115' ],
 >             date: '11-28-2021',
 >             place: 'C',
@@ -124,8 +125,21 @@
 >             startTime: '12:00',
 >             reservedSeat: 200
 >             },
->             title: '방방콘',
->             phone: '01023433333'
+>             title: '방방콘'
+>         },
+>         {  
+>             phone:"01012345678",
+>             password: 'abcdef1!',
+>             seat: [ 'A100' ],
+>             date: '11-28-2021',
+>             place: 'C',
+>             time: {
+>             endTime: '14:00',
+>             allSeat: 400,
+>             startTime: '12:00',
+>             reservedSeat: 200
+>             },
+>             title: '겨울이야기',
 >         },
 >         ...
 >         ]
