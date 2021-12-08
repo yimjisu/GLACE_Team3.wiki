@@ -1,8 +1,6 @@
 # 1. 공연 정보
 ## GET shows
-* return : 모든 공연 정보
-* Input Data Format Example<br/>
-No input data requires
+* Output : 모든 공연 정보 (제목, 장소, 기간, 런타임, 포스터 이미지, 전체 좌석 개수)
 * Output Data Format Example<br/>
 >          [{
 >                   title : "공연 제목",
@@ -10,15 +8,14 @@ No input data requires
 >                   startDate : "21.11.11",
 >                   endDate : "21.11.21",
 >                   runTime: "120",
->                   img : "img url"
+>                   img : "img url",
+>                   totalSeatNumber : 586,
 >          }, ...]
 
 
 
 ## GET show/:name
-* return : 선택한 공연의 공연 날짜와 시간 및 예약된 좌석 개수
-* Input Data Format Example<br/>
-No input data requires
+* Output : 선택한 공연의 공연 날짜와 시간 및 예약된 좌석 개수
 * Output Data Format Example<br/>
 >          {  
 >                  '11-24-2021': [
@@ -31,7 +28,8 @@ No input data requires
 
 # 2. 좌석 정보
 ## GET seatInfo
-* 특정 공연의 좌석 배치도 및 예약한 좌석 정보를 return
+* Input : 선택한 공연 정보 (제목, 날짜 및 시간)
+* Output : 특정 공연의 좌석 배치도 및 현재 선점된 좌석
 * Input Data Format Example<br/>
 >          {
 >                  title: "겨울이야기",
@@ -41,12 +39,12 @@ No input data requires
 
 * Output Data Format Example
 >         {
->                 jsonFile: "data base url",
+>                 jsonFile: SeatLayout,
 >                 reserved: ['A10', 'B16', 'C2', 'D5'],
 >                 progress: ['A8', 'C25']
 >          }
 
-* Format of data of jsonFile(path)
+* Format of Seat Layout
 >         {"map" :
 >          {"size":
 >                 {
@@ -72,7 +70,12 @@ No input data requires
 >          }
 
 ## POST seat/:seatID
-* 특정 공연 좌석 배치도에서 선점된 좌석을 list로 return
+* Input : 선택한 공연 정보, 좌석 및 해당 좌석을 선점 / 취소 / 예약하고자 하는지
+* Output : 해당 좌석이 선점되었는지 아닌지
+* Result
+** Progress : 선점이 안된 경우 Firestore에서 해당 좌석이 Progress로 저장됨
+** Cancel : Firestore에서 해당 좌석이 delete됨
+** Reserved : Firestore에서 해당 좌석이 Reserved로 저장됨 
 * Input Data Format Example
 >         {
 >                  title: "겨울이야기",
@@ -88,8 +91,8 @@ No input data requires
 
 # 3. 예약 정보
 ## POST reservation
-공연 정보, 사용자 개인정보 (전화번호, 비밀번호), 선택한 좌석
--> 예약 정보 db에 추가
+* Input : 공연 정보, 사용자 개인정보 (전화번호, 비밀번호), 선택한 좌석
+* Result : 예약 정보를 Firestore에 추가
 * Input Data Format Example
 >     {
 >         title: "겨울이야기",
@@ -101,8 +104,8 @@ No input data requires
 >         seat:["A1","A2"]  
 >     }
 ## POST /user/reservation
-핸드폰 번호, 비밀번호
-->예약한 공연 정보
+* Input : 핸드폰 번호, 비밀번호
+* Output : 사용자가 예약한 모든 공연 정보
 * Input Data Format Example
 > 
 >         phone:"01012345678",
