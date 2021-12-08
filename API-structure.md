@@ -139,7 +139,7 @@
 >             startTime: '12:00',
 >             reservedSeat: 200
 >             },
->             title: '겨울이야기',
+>             title: '겨울이야기'
 >         },
 >         ...
 >         ]
